@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block title %}Projects{% endblock %}
+{% block content %}
+<div id="threejs-container"></div>
+<h1>My Projects</h1>
+<ul>
+    {% for project in projects %}
+        <li>
+            <strong>{{ project.name }}</strong>: {{ project.description }}
+            (<a href="{{ project.link }}">View</a>)
+        </li>
+    {% endfor %}
+</ul>
+{% endblock %}
