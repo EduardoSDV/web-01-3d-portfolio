@@ -1,14 +1,16 @@
 {% extends 'base.html' %}
 {% block title %}Projects{% endblock %}
+
 {% block content %}
-<div id="threejs-container"></div>
-<h1>My Projects</h1>
-<ul>
+<h1>Projects</h1>
+<ul class="projects">
     {% for project in projects %}
-        <li>
-            <strong>{{ project.name }}</strong>: {{ project.description }}
-            (<a href="{{ project.link }}">View</a>)
-        </li>
+    <li>
+        <h2>{{ project.name }}</h2>
+        <p>{{ project.description }}</p>
+        <p class="technologies">{{ project.technologies }}</p>
+        <a href="{{ project.link }}">{{ project.link_text }}<span class="visually-hidden">: {{ project.name }}</span></a>
+    </li>
     {% endfor %}
 </ul>
 {% endblock %}

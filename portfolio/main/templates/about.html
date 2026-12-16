@@ -1,6 +1,17 @@
 {% extends 'base.html' %}
 {% block title %}About{% endblock %}
+
 {% block content %}
-<h1>about me</h1>
-<p>get in touch.</p>
+<h1>About me</h1>
+<p>I'm a Computer Science junior at the University of Massachusetts Amherst, and I expect to graduate in 2028. My upper-level coursework focuses on artificial intelligence and machine learning. Outside class, I build web projects with Python and JavaScript.</p>
+<p>I completed the International Baccalaureate Diploma Programme in Oviedo, Spain, focusing on mathematics and computer science. I've also tutored students in Python and programming basics. At UMass, I'm on the rowing team, and I took part in a hackathon in November 2026.</p>
+<p>I speak Spanish and English fluently, and I'm certified in French.</p>
+
+<h2>Skills</h2>
+<dl class="skills">
+    {% for group, items in skills %}
+    <dt>{{ group }}</dt>
+    <dd>{{ items }}</dd>
+    {% endfor %}
+</dl>
 {% endblock %}

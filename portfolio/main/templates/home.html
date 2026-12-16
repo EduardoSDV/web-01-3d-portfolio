@@ -1,9 +1,19 @@
 {% extends 'base.html' %}
 {% load static %}
 {% block title %}Home{% endblock %}
+{% block main_class %}home{% endblock %}
 
 {% block content %}
-<div id="threejs-container"></div> <!-- Container for the 3D animation -->
+<div class="intro">
+    <h1>Computer Science junior at UMass Amherst</h1>
+    <p>Pick something on the desk to look around.</p>
+</div>
+{# These links work on their own. app.js places them over the 3D objects. #}
+<div id="desk-scene" class="scene">
+    <a class="scene-label" data-object="books" href="{% url 'about' %}">About me</a>
+    <a class="scene-label" data-object="monitor" href="{% url 'projects' %}">Projects</a>
+    <a class="scene-label" data-object="phone" href="{% url 'contact' %}">Contact</a>
+</div>
 {% endblock %}
 
 {% block scripts %}

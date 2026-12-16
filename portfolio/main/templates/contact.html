@@ -1,6 +1,15 @@
 {% extends 'base.html' %}
 {% block title %}Contact{% endblock %}
+
 {% block content %}
 <h1>Contact</h1>
-<p></p>
+<p>Email is the best way to reach me, especially about internships and projects.</p>
+<dl class="skills">
+    <dt>Email</dt>
+    <dd><a href="mailto:{{ email }}">{{ email }}</a></dd>
+    <dt>GitHub</dt>
+    <dd><a href="{{ github_url }}">github.com/EduardoSDV</a></dd>
+    <dt>Online CV</dt>
+    <dd><a href="{{ website_url }}">eduardosdv.github.io/cs-cv</a></dd>
+</dl>
 {% endblock %}
